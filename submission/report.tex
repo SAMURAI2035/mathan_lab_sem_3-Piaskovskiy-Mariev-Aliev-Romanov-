@@ -16,9 +16,12 @@
 \allowdisplaybreaks
 \newcommand{\command}[1]{\texttt{\small #1}}
 \newcommand{\runcommand}{\mbox{\texttt{\scriptsize python experiments.py}}}
-% ФИО и группа.
-\newcommand{\team}{Пясковский, Мариев, Алиев, Романов}
-\newcommand{\groupnumber}{\rule{3cm}{0.4pt}}
+\newcommand{\team}{%
+  Алиев Аслан-Бек Магомедович\\
+  Марьёв Егор Алексеевич\\
+  Романов Егор Алексеевич\\
+  Пясковский Александр Михайлович}
+\newcommand{\streamnumber}{1.4}
 \newcommand{\illustration}[4]{%
   \begin{center}
     \includegraphics[width=#1\linewidth]{#2}\par
@@ -49,8 +52,9 @@
 {\large\bfseries Вариант № 3\par}
 \vspace{18mm}
 \begin{minipage}{0.76\textwidth}
-\textbf{Команда:} \team\par
-\textbf{Группа:} \groupnumber\par
+\textbf{Команда}\par
+\team\par
+\textbf{Поток} \streamnumber\par
 \medskip
 \textbf{Цель работы.} Сопоставить аналитическое и численное интегрирование
 и исследовать, как дискретизация влияет на точность. Рассчитать чувствительность и
@@ -647,8 +651,4 @@ $d_{\rm крупн.}$, с & $d_{\rm мелк.}$, с & Число шагов &
 получены для заданных профиля трафика и истории, тогда как
 результаты о стационарной выпуклости и устойчивости исходной модели
 получены аналитически.
-
-\medskip
-\textbf{Источник.} Условие лабораторной работы по математическому анализу,
-3-й семестр, приложения А и Б, вариант № 3.
 \end{document}
